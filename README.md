@@ -1,2 +1,20 @@
-# gestion--tudiant-c
-My first programming projects in C and Python. Learning programming, improving my coding skills, and building real-world applications as a Computer Science student
+Gestion des étudiants - C
+
+Description
+
+This is my first C programming project as a Computer Science student.
+
+Features
+
+* Enter the student’s name.
+* Enter three grades.
+* Calculate the average.
+* Display the student’s result.
+
+Programming Language
+
+C
+
+Author
+
+Miryam student
